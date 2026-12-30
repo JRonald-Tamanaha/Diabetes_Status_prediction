@@ -27,13 +27,13 @@ Classifying people as non-diabetic, pre-diabetic, or diabetic from everyday self
 
 ## Run it
 ```bash
-git clone [your repo URL]
+git clone https://github.com/JRonald-Tamanaha/Diabetes_Status_prediction.git
 cd Diabetes_Status_prediction
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
-Open `notebooks/[notebook name].ipynb` in VS Code or Jupyter and run all cells.
+Open `notebooks/Final_project.ipynb` in VS Code or Jupyter and run all cells.
 
 ## Limitations
 - Self-reported survey data, so labels and answers can be inaccurate (many pre-diabetic people may report as non-diabetic).
