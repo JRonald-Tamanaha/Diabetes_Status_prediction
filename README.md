@@ -12,6 +12,8 @@ Classifying people as non-diabetic, pre-diabetic, or diabetic from everyday self
 
 ## Results
 
+Results vary by run
+
 | Model | Accuracy | Recall (non / pre / diabetic) |
 |---|---|---|
 | KNN (K=3) | 74.65% | 82% / 5% / 42% |
